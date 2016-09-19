@@ -1,0 +1,4 @@
+Taylor'd Milestones Glassware Inc. exists to supply high quality and trendy whiskey, scotch and beer glasses for home bars in North America. Our intention is that customers will be left with a sense of elegance & sophistication, while still feeling comfortable when using and entertaining with our line of glassware.
+Taylor'd Milestones Glassware Inc. was created in 2015, and is fast becoming an American household name. Our Whiskey, Scotch & Beer Glasses are made in america. We pride ourselves on delivering unbeatable customer service to our customers throughout North America.
+
+http://taylordmilestones.com/
